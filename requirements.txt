@@ -1,0 +1,8 @@
+pymupdf
+scikit-learn
+webvtt-py
+numpy
+fastapi
+uvicorn
+python-multipart
+ollama
